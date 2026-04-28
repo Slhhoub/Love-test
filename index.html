@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لعبتنا ❤️ - اختبار الحب</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ❤️ قلوب -->
+<div class="hearts"></div>
+
+<!-- 💌 زر المودال -->
+<button class="love-btn" onclick="openModal()">💌 كلمة من قلبي</button>
+
+<!-- 💌 Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span onclick="closeModal()" class="close">&times;</span>
+    <h2>ياقوتي ❤️</h2>
+    <p>
+      كنبغيك بزاف بطريقة ما تتوصفش ❤️<br>
+      توحشتك بزاف 😢<br>
+      حتى إلا ما كنهدروش دابا بزاف<br>
+      نتي ديما فقلبي ❤️<br>
+      <br>
+      كل لحظة معاك غالية عندي<br>
+      وكل بسمة ديالك تملأ قلبي بالفرح<br>
+      أنتي أجمل حاجة وقعت في حياتي ❤️
+    </p>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- ⏳ Timer -->
+  <div class="timer-section">
+    <p id="timer" class="timer-text"></p>
+  </div>
+
+  <!-- 📸 Slideshow -->
+  <div class="slideshow-container">
+    <div class="slideshow">
+      <img id="slide" src="https://images.unsplash.com/photo-1518895949257-7621c3c786d7?w=400&h=400&fit=crop" alt="Photo">
+    </div>
+  </div>
+
+  <!-- 🎯 Game -->
+  <div class="quiz-container">
+    <h1 id="question" class="question-title">واش كتبغيني؟ 😏</h1>
+
+    <div id="answers" class="answers-grid"></div>
+
+    <div class="progress-section">
+      <div class="progress-bar">
+        <div id="progressFill" class="progress-fill"></div>
+      </div>
+      <p class="progress-text">مرحلة <span id="step">1</span> / <span id="totalSteps">15</span></p>
+    </div>
+
+    <!-- Score Display (Hidden until end) -->
+    <div id="scoreSection" class="score-section hidden">
+      <div class="score-display">
+        <h2 id="scoreTitle">نتيجة الاختبار ❤️</h2>
+        <div class="score-meter">
+          <div id="scoreMeter" class="score-meter-fill"></div>
+        </div>
+        <p id="scorePercentage" class="score-percentage">0%</p>
+        <p id="scoreMessage" class="score-message"></p>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
